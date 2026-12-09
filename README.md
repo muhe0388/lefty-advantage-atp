@@ -16,7 +16,6 @@ Choose players, a court surface, and a match format to explore win probabilities
 - The familiarity analysis found no clear decline in the lefty win rate as righties' experience increased. The simulation evaluates only two assumed familiarity effects; it does not establish power for all such effects. Serve comparisons also show no clear overall advantage.
 - Adding handedness did not improve logistic-model log loss on the 2024–25 test set; differences for gradient boosting were very small.
 
-The final paper is kept locally and is not included in this repository.
 
 ## Repository layout
 
