@@ -1,0 +1,17 @@
+# Data that can be regenerated (see README: scripts/download_data.py, then notebooks 01-02)
+data/raw/
+data/processed/
+data/features/
+
+# OS / editor / Python
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Word lock files
+~$*
+
+# The final paper stays local and is not published with the code
+report/*.docx

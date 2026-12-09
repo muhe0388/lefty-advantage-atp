@@ -1,0 +1,11 @@
+family,subset,n,Δ log loss,95% CI low,95% CI high,share of resamples where Hand helped
+Logistic,All test matches,5189,0.00033,1e-05,0.00064,0.023
+Logistic,Left-vs-right,1159,0.00146,0.00011,0.00286,0.017
+Logistic,"L-v-R, Hard",671,0.00252,0.00052,0.00463,0.0085
+Logistic,"L-v-R, Clay",356,-0.00012,-0.00117,0.00089,0.5845
+Logistic,"L-v-R, Grass",132,0.00039,-0.00545,0.00628,0.434
+Boosting,All test matches,5189,-0.0,-0.00023,0.00023,0.5245
+Boosting,Left-vs-right,1159,-0.00032,-0.00124,0.00052,0.7515
+Boosting,"L-v-R, Hard",671,-0.00081,-0.00206,0.00038,0.9045
+Boosting,"L-v-R, Clay",356,0.0001,-0.00128,0.00151,0.4445
+Boosting,"L-v-R, Grass",132,0.00101,-0.00263,0.00478,0.289

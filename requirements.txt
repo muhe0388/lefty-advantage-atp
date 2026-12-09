@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn==1.8.0
+statsmodels
+matplotlib
+joblib
+streamlit>=1.40
+plotly

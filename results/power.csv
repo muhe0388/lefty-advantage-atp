@@ -1,0 +1,6 @@
+comparison,std. error (log-odds),smallest detectable
+Hard: edge beyond ratings,0.053,53.7% (vs 50%)
+Clay: edge beyond ratings,0.053,53.7% (vs 50%)
+Grass: edge beyond ratings,0.097,56.8% (vs 50%)
+Grass − Hard difference,0.116,8.0 points
+Grass − Clay difference,0.118,8.2 points
