@@ -2,6 +2,12 @@
 
 Sports Analytics final project. Using 26,795 completed ATP tour-level matches from 2015 to 2025, we test whether left-handed players beat right-handed players more often than their strength predicts, and whether that edge is larger on grass. We also test whether knowing a player's handedness improves a pre-match win-probability model.
 
+## Live app
+
+Try the interactive predictor: [Lefty Lab](https://lefty-lab-atp.streamlit.app/).
+
+Choose players, a court surface, and a match format to explore win probabilities with and without handedness. Player ratings and records are historical snapshots from 2015–2025, not live data.
+
 ## Main findings
 
 - Left-handers account for 14% of ATP match appearances, compared with roughly 10% of the general population.
